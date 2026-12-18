@@ -13,10 +13,10 @@ public class ProdutoTeste02 {
         System.out.println(produto.calcularImposto());
         System.out.println("=========");
 
-        Produto produto2 = new Tomate("cereja", 20);
-        System.out.println(produto2.getNome());
-        System.out.println(produto2.getValor());
-        System.out.println(produto2.calcularImposto());
+        produto = new Tomate("cereja", 20);
+        System.out.println(produto.getNome());
+        System.out.println(produto.getValor());
+        System.out.println(produto.calcularImposto());
 
     }
 }

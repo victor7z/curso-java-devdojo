@@ -1,4 +1,4 @@
-package academy.devdojo.maratonajava.javacore.Oexeption.teste;
+package academy.devdojo.maratonajava.javacore.Oexeption.error.teste;
 
 public class StackOverflowTeste01 {
     static void main(String[] args) {

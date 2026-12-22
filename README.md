@@ -15,19 +15,27 @@ O objetivo é documentar minha evolução em Java, consolidar a teoria com prát
 - Classes, objetos e atributos
 - Referências de objetos
 - Métodos com e sem parâmetros, com e sem retorno
+- Encapsulamento e construtores
+- Sobrecarga de métodos
+- Blocos de inicialização
+- Membros estáticos (`static`)
+- Associação entre classes
+- Herança e sobrescrita (`@Override`, `toString`)
+- Modificador `final`
+- Enumerações (`enum`)
+- Classes abstratas
+- Interfaces
+- Polimorfismo e programação orientada a interface (exemplo de repositório em memória, arquivo e banco de dados)
 
-## 🔄 Estudando agora
+## 🔄 Estudando agora (aula 100)
 
-- Encapsulamento
-- Construtores
-- Sobrecarga
-- Membros estáticos
+- Tratamento de exceções
+  - Hierarquia `Throwable`: `Error`, `Exception` e `RuntimeException`
+  - Exceções checked e unchecked
+  - `try` / `catch`, `throw` e `throws`
 
 ## 🚀 Próximos conhecimentos
 
-- Herança e polimorfismo
-- Classes abstratas e interfaces
-- Tratamento de exceções
 - Collections Framework
 - Manipulação de arquivos
 - Recursos avançados da linguagem

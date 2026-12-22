@@ -9,13 +9,13 @@ public class ExceptionTeste01 {
     }
 
     private static void criarNovoArquivo(){
-        File file = new File("arquivo\\test.txt");
-        try{
+        File file = new File("arquivo\\teste.txt");
+        try{ // tenta execultar
             boolean isCriado = file.createNewFile();
             System.out.println("Arquivo Criado " + isCriado);
 
-        }catch (IOException e){
-            e.printStackTrace();
+        }catch (IOException e){ // pega a excesao
+            e.printStackTrace(); // imprime a excesao da stack
         }
     }
 }

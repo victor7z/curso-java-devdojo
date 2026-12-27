@@ -7,24 +7,18 @@ public class RuntimeExceptionTeste04 {
     static void main(String[] args) {
      try {
         throw new RuntimeException();
-     } catch (ArrayIndexOutOfBoundsException e){
-         System.out.println("Dentro do ArrayIndexOutOfBoundsException");
      }
-     catch (IndexOutOfBoundsException e){
-         System.out.println("Dentro do IndexOutOfBoundsException");
-     }catch (IllegalArgumentException e){
-         System.out.println("Dentro do IllegalArgumentException");
+     catch (ArrayIndexOutOfBoundsException | IllegalArgumentException | ArithmeticException e){
+         System.out.println("Dentro do ArrayIndexOutOfBoundsException | IllegalArgumentException | ArithmeticException");
      }
-    catch (ArithmeticException e){
-         System.out.println("Dentro do ArithmeticException");
-     } catch (RuntimeException e){
+     catch (RuntimeException e){
          System.out.println("Dentro do RuntimeException");
      }
 
      try {
          talvezLanceException();
-     } catch (Exception e){
-
+     } catch (SQLException | FileNotFoundException e){
+         e.printStackTrace();
      }
 
     }
